@@ -44,8 +44,8 @@
 
 ## 7. 마무리
 
-- [ ] T015 `specs/001-production-quality/quickstart.md`의 실행·품질 검증을 모두 수행하고, 실제 실행 경로·설정을 `docs/ARCHITECTURE.md`에 반영.
-- [ ] T016 구현을 커밋·푸시하고 병합하지 않은 검토 PR을 연 뒤 `.scratch/handback.md`에 결과와 열어보는 순서 작성.
+- [X] T015 `specs/001-production-quality/quickstart.md`의 실행·품질 검증을 모두 수행하고, 실제 실행 경로·설정을 `docs/ARCHITECTURE.md`에 반영.
+- [X] T016 구현을 커밋·푸시하고 병합하지 않은 검토 PR을 연 뒤 `.scratch/handback.md`에 결과와 열어보는 순서 작성.
 
 ## 의존성과 병렬 진행
 

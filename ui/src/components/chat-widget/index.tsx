@@ -60,7 +60,7 @@ export function ChatWidget() {
           <MessageCircle aria-hidden="true" className="size-5" />
         </Button>
       </DialogTrigger>
-      <DialogContent className="inset-auto right-2 bottom-2 flex max-h-[85dvh] w-[calc(100%-1rem)] max-w-lg translate-0 flex-col gap-3 rounded-lg p-4 sm:right-4 sm:bottom-4">
+      <DialogContent placement="bottom-right" className="flex max-h-[85dvh] flex-col gap-3 p-4">
         <DialogHeader className="pr-6 text-left">
           <DialogTitle>품질 챗봇</DialogTitle>
           <DialogDescription>배치 품질과 요약 지표를 물어보세요. 시정조치는 조회하지 않습니다.</DialogDescription>
