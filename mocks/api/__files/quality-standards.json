@@ -1,0 +1,8 @@
+{
+  "batchRisk": { "field": "DefectRate", "operator": "gte", "value": 4 },
+  "metrics": [
+    { "id": "average-defect-rate", "name": "평균 불량률", "operation": "avg", "field": "DefectRate", "filter": null, "unit": "1,000개당 개수", "warning": { "operator": "gte", "value": 4 } },
+    { "id": "risk-batch-count", "name": "위험 배치 수", "operation": "count", "field": null, "filter": "risk", "unit": "개", "warning": { "operator": "gte", "value": 1 } },
+    { "id": "total-production-volume", "name": "총 생산량", "operation": "sum", "field": "ProductionVolume", "filter": null, "unit": "개", "warning": null }
+  ]
+}

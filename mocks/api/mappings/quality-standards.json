@@ -1,0 +1,8 @@
+{
+  "request": { "method": "GET", "urlPath": "/quality-standards" },
+  "response": {
+    "status": 200,
+    "headers": { "Content-Type": "application/json" },
+    "bodyFileName": "quality-standards.json"
+  }
+}
